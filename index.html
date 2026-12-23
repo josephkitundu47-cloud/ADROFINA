@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magaba Secondary School | Form I - IV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <h1>MAGABA SECONDARY <SCHOOl></h1>
+        <span>Excellence in Education • Form I – IV</span>
+      </div>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#gallery">School Gallery</a></li>
+          <li><a href="#requirements">Requirements</a></li>
+          <li><a href="#cost">Website Cost</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay">
+      <div class="container hero-content">
+        <h2>Welcome to Magaba Secondary School</h2>
+        <p>An O-Level Secondary School (Form I – IV) committed to academic excellence, discipline, and holistic development in Tanzania.</p>
+        <div class="hero-buttons">
+          <a href="#requirements" class="btn btn-primary">Admission Requirements</a>
+          <a href="#gallery" class="btn btn-secondary">View Campus Photos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Our School</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>Magaba Secondary School</strong> is a secondary education institution offering <strong>Form I to Form IV</strong>. We provide a supportive, disciplined, and well-resourced environment where students prepare for their CSEE (NECTA) national examinations and future careers.</p>
+          <p>Our campus features modern science laboratories, a stocked library, computer room, a spacious <strong>Dining Hall (DH)</strong> serving nutritious meals, dormitories, and sports facilities.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3>Form I – IV</h3>
+            <p>O-Level Only</p>
+          </div>
+          <div class="stat-card">
+            <h3>Quality</h3>
+            <p>Academic Focus</p>
+          </div>
+          <div class="stat-card">
+            <h3>DH Facility</h3>
+            <p>Dining Hall Included</p>
+          </div>
+          <div class="stat-card">
+            <h3>24/7</h3>
+            <p>Safe Boarding</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academics Section -->
+  <section id="academics" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Academic Programs (Form I – IV)</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Core Subjects</h3>
+          <p>Mandatory subjects following the Tanzania National O-Level Curriculum:</p>
+          <ul>
+            <li>Basic Mathematics</li>
+            <li>English Language &amp; Kiswahili</li>
+            <li>Biology &amp; Geography</li>
+            <li>History &amp; Civics</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Science &amp; Optional Subjects</h3>
+          <p>Additional subjects to build strong career foundations:</p>
+          <ul>
+            <li>Physics &amp; Chemistry</li>
+            <li>Bookkeeping &amp; Commerce</li>
+            <li>Computer Studies / ICS</li>
+            <li>Religion (CRK / Islamic Knowledge)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- School Image Gallery (With Upload Preview) -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="section-title">School Images &amp; Campus Gallery</h2>
+      <p class="section-subtitle">Click on any box below to upload and preview your actual Magaba Secondary School photos.</p>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img id="preview1" src="https://placehold.co/600x400/1b4332/ffffff?text=Main+School+Gate" alt="Main School Gate">
+          <div class="gallery-caption">
+            <span>Main Administration / Gate</span>
+            <label class="upload-btn">
+              Upload Photo <input type="file" accept="image/*" onchange="previewImage(event, 'preview1')">
+            </label>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img id="preview2" src="https://placehold.co/600x400/2d6a4f/ffffff?text=Form+I+-+IV+Classrooms" alt="Classrooms">
+          <div class="gallery-caption">
+            <span>Form I – IV Classrooms</span>
+            <label class="upload-btn">
+              Upload Photo <input type="file" accept="image/*" onchange="previewImage(event, 'preview2')">
+            </label>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img id="preview3" src="https://placehold.co/600x400/40916c/ffffff?text=Dining+Hall+(DH)" alt="Dining Hall">
+          <div class="gallery-caption">
+            <span>School Dining Hall (DH)</span>
+            <label class="upload-btn">
+              Upload Photo <input type="file" accept="image/*" onchange="previewImage(event, 'preview3')">
+            </label>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img id="preview4" src="https://placehold.co/600x400/52b788/ffffff?text=Science+Laboratory" alt="Science Lab">
+          <div class="gallery-caption">
+            <span>Science Laboratories</span>
+            <label class="upload-btn">
+              Upload Photo <input type="file" accept="image/*" onchange="previewImage(event, 'preview4')">
+            </label>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img id="preview5" src="https://placehold.co/600x400/1b4332/ffffff?text=Sports+and+School+Life" alt="Students and Sports">
+          <div class="gallery-caption">
+            <span>Sports &amp; School Life</span>
+            <label class="upload-btn">
+              Upload Photo <input type="file" accept="image/*" onchange="previewImage(event, 'preview5')">
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission Requirements -->
+  <section id="requirements" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">School Requirements</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Academic &amp; Documents</h3>
+          <ul>
+            <li>Birth Certificate (copy) &amp; 4 Passport-size photos</li>
+            <li>PSLE Result Slip (for Form I entry)</li>
+            <li>Transfer letter (for Form II – IV transfers)</li>
+            <li>Completed Medical Examination Form</li>
+            <li>Ream of A4 paper, mathematical set &amp; exercise books</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>School Uniforms</h3>
+          <ul>
+            <li>White short-sleeve shirt / blouse</li>
+            <li>Dark grey/navy trousers or pleated skirt (below knee)</li>
+            <li>Black leather shoes, white socks, school tie &amp; sweater</li>
+            <li><strong>Sports:</strong> School track suit, T-shirt &amp; canvas shoes</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Boarding &amp; DH Essentials</h3>
+          <ul>
+            <li>Mattress, 2 bedsheets, blanket &amp; mosquito net</li>
+            <li>Bucket, basin, soap &amp; personal toiletries</li>
+            <li>Steel trunk (sanduku) with padlock</li>
+            <li>Plate, cup &amp; spoon (for use in the Dining Hall / DH)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Website Development Cost Section -->
+  <section id="cost" class="section">
+    <div class="container">
+      <h2 class="section-title">Website Development Cost Estimate (Tanzania)</h2>
+      <p class="section-subtitle">Estimated cost breakdown for building and hosting the Magaba Secondary School website. Check optional add-ons to recalculate the total.</p>
+      
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Item / Feature</th>
+              <th>Description</th>
+              <th>Type</th>
+              <th>Cost (TZS)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Domain Name (.ac.tz / .co.tz)</strong></td>
+              <td>Official school domain registration (per year)</td>
+              <td>Annual</td>
+              <td>50,000</td>
+            </tr>
+            <tr>
+              <td><strong>2. Web Hosting &amp; SSL Certificate</strong></td>
+              <td>Secure cloud hosting, storage &amp; HTTPS security (per year)</td>
+              <td>Annual</td>
+              <td>200,000</td>
+            </tr>
+            <tr>
+              <td><strong>3. UI/UX Design &amp; Frontend</strong></td>
+              <td>Responsive HTML/CSS/JS design for mobile &amp; desktop</td>
+              <td>One-time</td>
+              <td>450,000</td>
+            </tr>
+            <tr>
+              <td><strong>4. Content, Gallery &amp; Requirements</strong></td>
+              <td>Setup of Form I–IV pages, DH &amp; campus photos, documents</td>
+              <td>One-time</td>
+              <td>200,000</td>
+            </tr>
+            <tr>
+              <td><strong>5. Maintenance &amp; Support</strong></td>
+              <td>Updates, backups, and technical support (first 3 months)</td>
+              <td>Optional</td>
+              <td>100,000</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr class="total-row">
+              <td colspan="3"><strong>Base Total Estimate</strong></td>
+              <td><strong>1,000,000 TZS</strong></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <!-- Interactive Cost Calculator -->
+      <div class="calculator-box">
+        <h3>Optional Add-ons Calculator</h3>
+        <div class="addons-list">
+          <label><input type="checkbox" class="addon" value="400000"> Online Student Application Portal (+400,000 TZS)</label>
+          <label><input type="checkbox" class="addon" value="600000"> Student Results / Grades System (+600,000 TZS)</label>
+          <label><input type="checkbox" class="addon" value="150000"> Professional Photography Visit (+150,000 TZS)</label>
+        </div>
+        <div class="grand-total">
+          Estimated Grand Total: <span id="totalCost">1,000,000</span> TZS
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="contact-grid">
+        <div>
+          <h3>Magaba Secondary School</h3>
+          <p><strong>Location:</strong> Kasulu, Kigoma, Tanzania</p>
+          <p><strong>Phone:</strong> +255 700 000 000</p>
+          <p><strong>Email:</strong> info@magabasec.ac.tz</p>
+          <p><strong>Office Hours:</strong> Mon – Fri, 7:30 AM – 4:00 PM</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input type="text" id="senderName" placeholder="Your Full Name" required>
+          <input type="email" id="senderEmail" placeholder="Your Email Address" required>
+          <textarea id="senderMessage" rows="4" placeholder="Write your message or inquiry..." required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formFeedback" class="feedback"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Magaba Secondary School. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
